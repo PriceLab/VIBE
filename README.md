@@ -11,15 +11,20 @@ This repository contains the scripts of statistical analyses and visualization c
 
 ```text
 .
-├── rscript_VIBE-Figure2-3B-3C-4B_SuppFig2A-2B.R     # Statistical analyses for identifying post-treatment side effects (Fig2),
-                                                       trajectories of % weigh change (Fig3B) and fatigue/nonFatigue   groups
-                                                       (Fig4B), and the relationship of endocrine treatment length with weight
-                                                       gains, age, and baseline weight  
-├── rscript_VIBE-Figure3A-4A.R     # GEE modeling for time-series dietary variables
-├── rscript_VIBE-Figure4C-4D-4E.R         # Firth's logistic regressions (logistf / brglm2)
-├── rscript_VIBE-GEEassociation-Fatigue-Omics.R     # Permutation testing for butyrate production flux
-├── rscript_VIBE-SuppFig1.R          # Publication-ready ggplot2 figures and boxplots
-├── rscript_VIBE-SuppFig3_deltaButyrate-permutation_fatigue-vs-nonFatigue.R          # Publication-ready ggplot2 figures and boxplots
-├── rscript_UKBproteomics-INHBB-RAB37_fatigue-vs-nonFatigue.R          # Publication-ready ggplot2 figures and boxplots
+├── rscript_VIBE-Figure2-3B-3C-4B_SuppFig2A-2B.R     # Statistical analyses for identifying post-treatment
+                                                       side effects (Fig2), trajectories of % weigh change
+                                                       (Fig3B) and fatigue/nonFatigue   groups (Fig4B),
+                                                       and the relationship of endocrine treatment length
+                                                       with weight gains, age, and baseline weight  
+├── rscript_VIBE-Figure3A-4A.R                       # Clinical/Dietary associations with weight gain and
+                                                       fatigue. Forest plot visualization (Fig3A,4A)
+├── rscript_VIBE-Figure4C-4D-4E.R                    # Volcano plot of Fatigue's omics signature (Fig4C).
+                                                       Trajectories of INHBB and RAB37 in VIBE (Fig4D,4E)
+├── rscript_VIBE-GEEassociation-Fatigue-Omics.R      # Fatigue's omics signature predicted using GEE
+├── rscript_VIBE-SuppFig1.R                          # Suppl.Fig1
+├── rscript_VIBE-SuppFig3_deltaButyrate-permutation_fatigue-vs-nonFatigue.R
+                                                     # Analysis of butyrate production rates (MCMM)
+├── rscript_UKBproteomics-INHBB-RAB37_fatigue-vs-nonFatigue.R
+                                                     # Statistical analysis of INHBB and RAB37 in UKB
 ├── LICENSE                     # MIT License
 └── README.md                   # Repository documentation
