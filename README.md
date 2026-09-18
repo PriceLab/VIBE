@@ -27,5 +27,5 @@ This repository contains the scripts of statistical analyses and visualization c
                                                      # Analysis of butyrate production rates (MCMM)
 ├── rscript_UKBproteomics-INHBB-RAB37_fatigue-vs-nonFatigue.R
                                                      # Statistical analysis of INHBB and RAB37 in UKB
-├── LICENSE                     # MIT License
-└── README.md                   # Repository documentation
+├── LICENSE                                          # MIT License
+└── README.md                                        # Repository documentation
