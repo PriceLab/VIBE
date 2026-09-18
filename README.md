@@ -22,6 +22,7 @@ This repository contains the scripts of statistical analyses and visualization c
                                                        Trajectories of INHBB and RAB37 in VIBE (Fig4D,4E)
 ├── rscript_VIBE-GEEassociation-Fatigue-Omics.R      # Fatigue's omics signature predicted using GEE
 ├── rscript_VIBE-SuppFig1.R                          # Suppl.Fig1
+├── rscript_VIBE-fatigue-microbiome.R                # Predicting microbiome associated with fatigue group
 ├── rscript_VIBE-SuppFig3_deltaButyrate-permutation_fatigue-vs-nonFatigue.R
                                                      # Analysis of butyrate production rates (MCMM)
 ├── rscript_UKBproteomics-INHBB-RAB37_fatigue-vs-nonFatigue.R
