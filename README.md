@@ -1,9 +1,9 @@
-# VIBE Study: Statistical & Microbiome Analysis Pipeline
+# VIBE Study
 
 [![R Version](https://img.shields.io/badge/R-v4.4.1-blue.svg)](https://www.r-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-This repository contains the statistical processing scripts, computational workflows, and analytical code for the **VIBE Study** manuscript (submitted to *npj Breast Cancer*). 
+This repository contains the statistical processing scripts, computational workflows, and analytical code for the **VIBE Study** manuscript. 
 
 The pipeline processes longitudinal clinical, patient-reported outcome (PRO), dietary, metabolomic, and gut microbiome profiling data across multiple post-chemotherapy timepoints (Baseline, EndChemo, 3M, 6M, 12M, 18M, and 24M).
 
