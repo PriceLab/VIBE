@@ -11,7 +11,10 @@ This repository contains the scripts of statistical analyses and visualization c
 
 ```text
 .
-├── rscript_VIBE-Figure2-3B-3C-4B_SuppFig2A-2B.R     # Statistical analyses for identifying post-treatment side effects (Fig2), trajectories of % weigh change (Fig3B) and fatigue/nonFatigue groups (Fig4B), and the relationship of endocrine treatment length with weight gains, age, and baseline weight  
+├── rscript_VIBE-Figure2-3B-3C-4B_SuppFig2A-2B.R     # Statistical analyses for identifying post-treatment side effects (Fig2),
+                                                       trajectories of % weigh change (Fig3B) and fatigue/nonFatigue   groups
+                                                       (Fig4B), and the relationship of endocrine treatment length with weight
+                                                       gains, age, and baseline weight  
 ├── rscript_VIBE-Figure3A-4A.R     # GEE modeling for time-series dietary variables
 ├── rscript_VIBE-Figure4C-4D-4E.R         # Firth's logistic regressions (logistf / brglm2)
 ├── rscript_VIBE-GEEassociation-Fatigue-Omics.R     # Permutation testing for butyrate production flux
