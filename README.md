@@ -11,6 +11,7 @@ This repository contains the scripts of statistical analyses and visualization c
 
 ```text
 .
+├── MetaPhlAn.nf                                     # Metagenomics data processing pipeline. Outputs taxonomic abundances.
 ├── rscript_VIBE-Figure2-3B-3C-4B_SuppFig2A-2B.R     # Statistical analyses for identifying post-treatment
                                                        side effects (Fig2), trajectories of % weigh change
                                                        (Fig3B) and fatigue/nonFatigue   groups (Fig4B),
@@ -27,5 +28,6 @@ This repository contains the scripts of statistical analyses and visualization c
                                                      # Analysis of butyrate production rates (MCMM)
 ├── rscript_UKBproteomics-INHBB-RAB37_fatigue-vs-nonFatigue.R
                                                      # Statistical analysis of INHBB and RAB37 in UKB
+├── Vibe_butyrate_predictions.ipynb                  # Prediction of microbiome SCFA predictions using Metaphlan species abundance and MICOM
 ├── LICENSE                                          # MIT License
 └── README.md                                        # Repository documentation
